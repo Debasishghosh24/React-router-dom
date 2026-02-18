@@ -2,10 +2,10 @@ import React from 'react'
 
 const Footer = () => {
   return (
-    <footer className="bg-gray-200 text-gray-700 text-center py-8 mt-10">
+    <footer className="bg-gray-200 text-gray-700 text-center py-18 mt-10 ">
 
       
-      <div className="flex flex-wrap justify-center gap-6 text-lg font-medium">
+      <div className="flex flex-wrap justify-center gap-4 text-lg font-medium">
         <a href="#">Home</a>
         <span>|</span>
         <a href="#">About The Portal</a>

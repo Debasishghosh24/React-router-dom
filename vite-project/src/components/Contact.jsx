@@ -96,7 +96,7 @@ const Contact = () => {
             className='w-full h-full object-fill rounded-2xl' />
         </div>
 
-        <div className='px-8 pt-13 text-justify'>
+        <div className='px-8 pt-13 text-justify text-black'>
           <p> West Bengal has an adolescent (10-19 years) population of 1.73 Crores, out of which 48.11% are girls. At this period of adolescence, child marriage and trafficking are issues of major social concern which adversely affect the education, health, nutritional status, growth and development of girls. In this context KanyashreePrakalpa is an innovative scheme of the Government of West Bengal with the power of creating an enabling environment to elevate the education, health and nutrition status of women and children throughout the State.
             <br />
             <br />
@@ -105,9 +105,9 @@ const Contact = () => {
 
         <h1 className='text-4xl text-blue-400 font-bold mt-10 text-center'>Please fill this kanyashree from :</h1>
       
-        <div className='flex justify-center mt-32 pb-20'>
+        <div className='flex justify-center text-black mt-32 pb-20'>
           <form onSubmit={handleSubmit}
-          className='border-2 shadow-xl rounded-xl p-10 w-[600px]'>
+          className=' bg-gray-400 border-2 shadow-xl rounded-xl p-10 w-[600px]'>
 
             <h2 className='text-2xl font-bold text-center mb-8 text-teal-600'>Registration Form</h2>
             <input

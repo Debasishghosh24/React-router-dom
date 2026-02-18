@@ -64,10 +64,10 @@ const About = () => {
 
         
 
-        <div className="flex justify-center mt-32 pb-20">
+        <div className="flex justify-center mt-32 pb-20 ">
           <form
             onSubmit={handleSubmit}
-            className=" border-2 shadow-xl rounded-xl p-10 w-[600px]"
+            className=" bg-gray-400 border-2 shadow-xl rounded-xl p-10 w-[600px]"
           >
             <h2 className="text-2xl font-bold text-center mb-8 text-teal-600">
               Citizen Registration Form

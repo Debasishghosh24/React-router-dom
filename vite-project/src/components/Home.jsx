@@ -24,16 +24,13 @@ const Home = () => {
   }, [])
 
 
-
-
-
   return (
     <>
 
-      <div className='w-full h-full overflow-hidden mt-24 '>
+      <div className='w-full h-full overflow-hidden  '>
         <img src={images[current]}
           alt="banner"
-          className='w-full h-85 object-fill transition-all duration-700' />
+          className='w-full h-90 object-fill  transition-all duration-700' />
       </div>
 
 
@@ -58,7 +55,7 @@ const Home = () => {
           </p>
 
         </div> */}
-          <div className="relative w-80 bg-white text-base rounded-2xl p-2 overflow-hidden group cursor-pointer">
+          <div className="relative w-80 bg-yellow-50 text-base rounded-2xl p-2 overflow-hidden group cursor-pointer">
 
             {/* LEFT DOOR */}
             <div className="absolute top-0 left-0 h-full w-1/2 bg-indigo-600 
@@ -99,7 +96,7 @@ const Home = () => {
 
 
         <Link to="/Contact">
-          <div className="relative w-80 bg-white text-base rounded-2xl p-2 overflow-hidden group cursor-pointer">
+          <div className="relative w-80 bg-yellow-50 text-base rounded-2xl p-2 overflow-hidden group cursor-pointer">
 
             {/* LEFT DOOR */}
             <div className="absolute top-0 left-0 h-full w-1/2 bg-indigo-600 
@@ -139,8 +136,8 @@ const Home = () => {
         </Link>
 
 
-        <div className="relative w-80 bg-white text-base rounded-2xl p-2 overflow-hidden group cursor-pointer">
-
+        <div className="relative w-80 bg-yellow-50 text-base rounded-2xl p-2 overflow-hidden group cursor-pointer">
+         
           {/* LEFT DOOR */}
           <div className="absolute top-0 left-0 h-full w-1/2 bg-indigo-600 
                   -translate-x-full 
@@ -175,16 +172,6 @@ const Home = () => {
           </div>
 
         </div>
-
-
-
-
-
-
-
-
-
-
 
       </div>
 
